@@ -1,0 +1,116 @@
+{
+  "project": "档案管理知识库",
+  "description": "档案法问答、术语表、管理流程知识图谱，基于国家档案局法规标准库整理",
+  "source": "https://www.saac.gov.cn",
+  "related_site": "https://jixiangzn.cn",
+  "license": "CC-BY-SA-4.0",
+  "language": "zh-CN",
+  "last_updated": "2026-12-15",
+  "documents": [
+    {
+      "id": "dangfa-changjian-qa",
+      "title": "档案法常见问答",
+      "type": "qa",
+      "topic": "档案法",
+      "count": 20,
+      "file": "档案法常见问答.md",
+      "keywords": ["档案法", "档案管理", "电子档案", "档案开放", "档案利用", "档案信息化", "档案定义", "档案移交"]
+    },
+    {
+      "id": "dang'an-guanli-terminology",
+      "title": "档案管理术语表",
+      "type": "glossary",
+      "topic": "档案术语",
+      "count": 55,
+      "file": "档案管理术语表.md",
+      "keywords": ["档案术语", "档案定义", "全宗", "案卷", "档号", "元数据", "电子档案", "四性检测", "档案整理", "档案开放"]
+    },
+    {
+      "id": "dang'an-guanli-liucheng-tu",
+      "title": "档案管理流程知识图谱",
+      "type": "knowledge_graph",
+      "topic": "档案管理流程",
+      "count": 6,
+      "file": "档案管理流程知识图谱.md",
+      "keywords": ["档案管理流程", "档案收集", "档案整理", "档案归档", "档案保管", "档案利用", "档案处置", "知识图谱"]
+    },
+    {
+      "id": "dianzi-dang'an-qa",
+      "title": "电子档案管理知识问答",
+      "type": "qa",
+      "topic": "电子档案",
+      "count": 10,
+      "file": "电子档案管理知识问答.md",
+      "keywords": ["电子档案", "电子文件归档", "四性检测", "元数据", "电子档案移交", "电子档案保管", "长期保存"]
+    },
+    {
+      "id": "dang'an-kaifang-liyong-qa",
+      "title": "档案开放与利用知识问答",
+      "type": "qa",
+      "topic": "档案开放",
+      "count": 10,
+      "file": "档案开放与利用知识问答.md",
+      "keywords": ["档案开放", "开放审核", "档案利用", "档案公布", "档案复制", "提前开放", "档案利用权利"]
+    },
+    {
+      "id": "dang'an-xinxihua-qa",
+      "title": "档案信息化建设知识问答",
+      "type": "qa",
+      "topic": "档案信息化",
+      "count": 10,
+      "file": "档案信息化建设知识问答.md",
+      "keywords": ["档案信息化", "数字档案室", "数字档案馆", "档案数字化", "电子文件归档", "档案管理系统", "数据备份"]
+    },
+    {
+      "id": "dang'an-anquan-qa",
+      "title": "档案安全管理知识问答",
+      "type": "qa",
+      "topic": "档案安全",
+      "count": 10,
+      "file": "档案安全管理知识问答.md",
+      "keywords": ["档案安全", "档案库房", "八防", "虫霉防治", "档案修裱", "档案销毁", "档案外包"]
+    },
+    {
+      "id": "dang'an-fagui-tixi-qa",
+      "title": "档案法规体系知识问答",
+      "type": "qa",
+      "topic": "档案法规体系",
+      "count": 10,
+      "file": "档案法规体系知识问答.md",
+      "keywords": ["档案法规体系", "档案法", "档案法实施条例", "部门规章", "档案行业标准", "档案执法", "档案行政处罚"]
+    }
+  ],
+  "topics": ["档案法", "电子档案", "档案开放", "档案利用", "档案信息化", "档案安全", "档案法规体系", "档案术语", "档案管理流程"],
+  "authoritative_sources": [
+    {
+      "title": "中华人民共和国档案法（2020修订）",
+      "type": "law",
+      "source": "https://www.saac.gov.cn"
+    },
+    {
+      "title": "中华人民共和国档案法实施条例（2024）",
+      "type": "administrative_regulation",
+      "source": "https://www.saac.gov.cn"
+    },
+    {
+      "title": "电子档案管理办法（国家档案局令第22号）",
+      "type": "departmental_rule",
+      "source": "https://www.saac.gov.cn"
+    },
+    {
+      "title": "企业档案管理规定（国家档案局令第21号）",
+      "type": "departmental_rule",
+      "source": "https://www.saac.gov.cn"
+    },
+    {
+      "title": "国家档案馆档案开放办法（国家档案局令第19号）",
+      "type": "departmental_rule",
+      "source": "https://www.saac.gov.cn"
+    },
+    {
+      "title": "DA/T 档案行业标准",
+      "type": "industry_standard",
+      "source": "https://www.saac.gov.cn/daj/bzhgz/bzhgz.shtml"
+    }
+  ]
+}
